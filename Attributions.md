@@ -1,0 +1,3 @@
+Original code for partial interpretation of iClicker signals (not including display management or other input modes) was from [https://github.com/siefkenj/iclickerpoll](https://github.com/siefkenj/iclickerpoll) under a GPL v3.0 license.
+
+Code for the JavaScript GameBoy/GameBoy Color emulator was from [https://github.com/taisel/GameBoy-Online](https://github.com/taisel/GameBoy-Online) under a MIT license.
