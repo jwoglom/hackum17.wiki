@@ -1,7 +1,4 @@
-hackum17
-========
-
-For Windows:
+## Windows
 * install and run Zadig (http://zadig.akeo.ie/)
 * Choose "iClicker Base" and install the libusb-win32 driver
 * pip install virtualenvwrapper-win pypiwin32
@@ -12,7 +9,7 @@ For Windows:
 * Run redis in WSL (redis-server)
 * ./manage.py runserver on port 8000
 
-Linux/Mac:
+## Linux/Mac
 * mkvirtualenv hackum17 --python=$(which python3)
 * workon hackum17
 * pip install -r requirements.txt
