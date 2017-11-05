@@ -1,5 +1,5 @@
 ## Pre-installation
-Add any necessary ROMs to the installation by going to `hackum17/hackum/main/static`, and create a folder named `roms`. For any ROMs you would like to load, first use a Base 64 encoder (ex. [https://opinionatedgeek.com/Codecs/Base64Encoder](https://opinionatedgeek.com/Codecs/Base64Encoder)]) to convert it to a data URI string, and save it to a .txt file. Then, insert it into the `roms` folder. 
+Add any necessary ROMs to the installation by going to `hackum17/hackum/main/static`, and create a folder named `roms`. For any ROMs you would like to load, first use a Base 64 encoder (ex. [https://opinionatedgeek.com/Codecs/Base64Encoder](https://opinionatedgeek.com/Codecs/Base64Encoder)) to convert it to a data URI string, and save it to a .txt file. Then, insert it into the `roms` folder. 
 
 ## Windows
 1. Install and run Zadig ([http://zadig.akeo.ie/]).
