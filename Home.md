@@ -6,5 +6,6 @@ Welcome to the wiki for iClicker Plays Pokemon! This was a quick project develop
 
 - [[Hardware|Hardware]]
 - [[Installation|Installation]]
+- [[API|API]]
 - [[Troubleshooting|Troubleshooting]]
 - [[Attributions|Attributions]]
